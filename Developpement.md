@@ -28,17 +28,19 @@ The user system is developed based on Auth0. This should make it possible in the
 
 * 
 * [User authentication module by vertabelo](https://vertabelo.com/blog/user-authentication-module/)
-<p align="center">
-<img src="https://github.com/obiorg/obi-sql/assets/19176533/8586b6f1-2b67-40c6-a9b3-b56fbd6bb251 width="100%" height="512"/>
-</p>
-
 * [Auth0 Concept](https://auth0.com/docs/authenticate/database-connections/custom-db/overview-custom-db-connections)
 
 
-obi-sql base on that produce the following
+obi-sql base on that produce from vertabelo the following
 
-<p align="center">
-<img src="https://github.com/obiorg/obi-sql/assets/19176533/6fae2f5b-0132-41e2-870d-e161a0a2ac10 />
-</p>
+| Vertabelo Proposal  | obi-sql |
+| ------------- | ------------- |
+| ![images](https://github.com/obiorg/obi-sql/assets/19176533/8586b6f1-2b67-40c6-a9b3-b56fbd6bb251) | ![image](https://github.com/obiorg/obi-sql/assets/19176533/39cb28ae-5e28-44ef-8b8a-4fd97545b9e7) | 
+
+
+
+
+
+
 
 
