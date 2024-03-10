@@ -49,8 +49,9 @@ A company refers to an operational organization, the product of the activity gen
 A company is characterized by a code, a designation and above all its association with a business. The company may be recognized as main in the business. Information on the year of construction, logo, activation or location can be associated.
 
 <p align="center">
-<img src="https://github.com/obiorg/obi-sql/assets/19176533/2320cb35-d483-4616-87ab-1fe5ec606848" />
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/3ce147fc-5709-471c-b7d2-d267fe34720a" />
 </p>
+
 
 
 
