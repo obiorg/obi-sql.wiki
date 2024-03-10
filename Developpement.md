@@ -17,9 +17,8 @@ This is why the use of the system established by [countries-states-cities-databa
 * **states** : States are locations within a country
 * **cities** : Cities are locations within a city
 <p align="center">
-<img src="https://github.com/obiorg/obi-sql/assets/19176533/fccb4a27-7c12-477a-959f-68cea5c80110" />
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/4976a61b-dee1-4a0c-9549-22f044c11839" />
 </p>
-
 
 
 
@@ -49,8 +48,9 @@ A company refers to an operational organization, the product of the activity gen
 A company is characterized by a code, a designation and above all its association with a business. The company may be recognized as main in the business. Information on the year of construction, logo, activation or location can be associated.
 
 <p align="center">
-<img src="https://github.com/obiorg/obi-sql/assets/19176533/0e587a1a-42ab-496d-a79d-01f372fc7b2b)" />
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/2320cb35-d483-4616-87ab-1fe5ec606848" />
 </p>
+
 
 
 
@@ -69,11 +69,14 @@ The user system is developed based on Auth0. This should make it possible in the
 
 obi-sql base on that produce from vertabelo the following
 
-| Vertabelo Proposal  | obi-sql |
-| ------------- | ------------- |
-| ![images](https://github.com/obiorg/obi-sql/assets/19176533/8586b6f1-2b67-40c6-a9b3-b56fbd6bb251) | ![image](https://github.com/obiorg/obi-sql/assets/19176533/39cb28ae-5e28-44ef-8b8a-4fd97545b9e7) | 
+<p align="center">
+<table>
+<tr><th>Vertabelo Proposal</th><th>obi-sql</th></tr>
 
-
+<tr><td><img src="https://github.com/obiorg/obi-sql/assets/19176533/8586b6f1-2b67-40c6-a9b3-b56fbd6bb251" /></td>
+<td><img src="https://github.com/obiorg/obi-sql/assets/19176533/7c363640-7b30-4c7a-84c6-69ad03cf250c" /></td></tr>
+</table>
+</p>
 
 
 
