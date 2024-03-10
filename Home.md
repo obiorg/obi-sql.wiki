@@ -2,7 +2,7 @@
 
 obi-sql is the database use to main obi environnement. In this wiki you will find last and more updated information related with the databse situation. 
 
-## Why is suppose to be here ?
+## What is suppose to be here ?
 
 In this wiki, we should provide all information related to idea and developpement of those in order to help fast gettings started with the tools. 
 
