@@ -23,3 +23,22 @@ This is why the use of the system established by [countries-states-cities-databa
 ## Corporate group system
 
 ## User system
+
+The user system is developed based on Auth0. This should make it possible in the future to be able to integrate user management with this functionality while currently allowing the use of a version of direct connection to the developer application in local operation.
+
+* 
+* [User authentication module by vertabelo](https://vertabelo.com/blog/user-authentication-module/)
+<p align="center">
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/8586b6f1-2b67-40c6-a9b3-b56fbd6bb251 width="100%" height="512"/>
+</p>
+
+* [Auth0 Concept](https://auth0.com/docs/authenticate/database-connections/custom-db/overview-custom-db-connections)
+
+
+obi-sql base on that produce the following
+
+<p align="center">
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/6fae2f5b-0132-41e2-870d-e161a0a2ac10 />
+</p>
+
+
