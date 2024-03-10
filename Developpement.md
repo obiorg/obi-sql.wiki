@@ -21,7 +21,41 @@ This is why the use of the system established by [countries-states-cities-databa
 </p>
 
 
+
+
+
+
+
 ## Corporate group system
+
+The business organization system is based on a 3-level system. These levels are broken down as follows.
+* The entities:
+Entities refer to a group or investors which are involved in one or more markets. Ex: Castel Group.
+
+An entity is characterized by a designation and location information. It can have a proprietary logo and be considered main (main). A year of creation can be entered.
+
+* The bussinesses:
+
+A bussiness refers to an organization generally based on identical main financial management and in the same environment (country).
+
+A bussiness is characterized by a code, a designation and above all refers to an entity (group or investor). Location information, logo, main information, year of construction and its state (active/inactive) can be specified.
+
+A bussiness allows the grouping of value-added operations that depend on or are made up of companies.
+
+* Companies :
+
+A company refers to an operational organization, the product of the activity generating it. It contains the activities and the stakeholders acting on it.
+
+A company is characterized by a code, a designation and above all its association with a business. The company may be recognized as main in the business. Information on the year of construction, logo, activation or location can be associated.
+
+<p align="center">
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/0e587a1a-42ab-496d-a79d-01f372fc7b2b)" />
+</p>
+
+
+
+
+
 
 ## User system
 
