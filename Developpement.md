@@ -17,8 +17,9 @@ This is why the use of the system established by [countries-states-cities-databa
 * **states** : States are locations within a country
 * **cities** : Cities are locations within a city
 <p align="center">
-<img src="https://github.com/obiorg/obi-sql/assets/19176533/5c8c7296-8c03-4fb8-bbfc-1576c421df80" />
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/fccb4a27-7c12-477a-959f-68cea5c80110" />
 </p>
+
 
 ## Corporate group system
 
@@ -26,7 +27,8 @@ This is why the use of the system established by [countries-states-cities-databa
 
 The user system is developed based on Auth0. This should make it possible in the future to be able to integrate user management with this functionality while currently allowing the use of a version of direct connection to the developer application in local operation.
 
-* 
+
+
 * [User authentication module by vertabelo](https://vertabelo.com/blog/user-authentication-module/)
 * [Auth0 Concept](https://auth0.com/docs/authenticate/database-connections/custom-db/overview-custom-db-connections)
 
