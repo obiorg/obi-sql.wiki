@@ -1,4 +1,4 @@
-# Welcome to the obi-sql wiki !
+# Welcome to the obi-sql wiki 
 
 obi-sql is the database use to main obi environnement. In this wiki you will find last and more updated information related with the databse situation. 
 
