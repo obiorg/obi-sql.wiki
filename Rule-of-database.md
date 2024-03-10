@@ -117,20 +117,47 @@ GO
 # Standard types Fields and size
 
 
-_**VARCHAR (45):**_
+* _**VARCHAR (45):**_
 Should be use when for a code or shorter name.
 
-_**VARCHAR (255):**_
+* _**VARCHAR (255):**_
 Should be use for designation, small comment, or description,
 
-_**VARCHAR (512)**_
+* _**VARCHAR (512)**_
 Should be use for path – directory, files, …
 
-_**VARCHAR (1024)**_
+* _**VARCHAR (1024)**_
 Should be use for small picatures, …
 
 
 
 
 
+
+
 # Naming convention
+
+
+
+### Table:
+
+
+Fields or Attributes: 
+All attributes need to be defined in lower case as per first word.
+When an attribute require combine text none of the character “-“ or “_” should be used but only Upper case : 
+	GOOD 	:  cEntreprise, 
+	BAD	: c_Entreprise or c_entreprise, 
+
+
+### Trigger: 
+When create a trigger this one should be defined with prefix “tgr_” following by table name “tableName_” finishing by field attribute name “attributeName”. 
+Example:
+-	table “entities” contain a trigger on “changed” value while update
+tgr_entities_changed
+
+
+
+
+
+
+
