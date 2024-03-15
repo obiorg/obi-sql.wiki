@@ -3,6 +3,7 @@
 Note devloppement start from file : 
 [05_obi_0001.v1.sql](https://github.com/obiorg/obi-sql/blob/main/sql-start/05_obi_0001.v1.sql)
 > Information of locations will be fill by [20_obi_fill_0001.sql](https://github.com/obiorg/obi-sql/blob/main/sql-start/20_obi_fill_0001.sql)
+> System information of database need to be done by with [20_obi_fill_0002.sql]()
 
 
 ## Location system
