@@ -86,3 +86,65 @@ obi-sql base on that produce from vertabelo the following
 
 
 
+
+
+## Driver & Machines
+
+We introduce here context of machinery. Machinery is unitary or a consortium of machines associated with one or more controllers called CPUs.
+
+> NB: The term machinery is selected to avoid possible confusion with equipment. Ex: a CO2 production station is made up of a set of equipment but this equipment is not subject to a controller. Very often a single controller makes it possible to control all of those (of this machinery).
+
+To identify these controllers, it is necessary to define a machine which consists of access information to it: the entry door and the method.
+
+As predefined, the machines will need Ethernet connection information (an IP address), connection to the controller (rack, slot, address, node, etc.) depending on the technology.
+
+To access low-level controllers, this requires validation of a communication medium (communication method). We will describe this by a **driver**.
+A **driver** will make it possible to describe the means used to reach and communicate with a machine
+
+As the drivers are proprietary, they are _not affiliated with the organization_ and will not carry this information.
+Unlike the driver, the _machines are specific to a company_ and will therefore be attached to it.
+
+
+<p align="center">
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/56ba038c-b8ca-4ffd-b32e-bdc0aca91377" />
+</p>
+
+
+
+
+
+
+
+
+
+## Tags system
+
+
+<p align="center">
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/b444e7ee-b24e-4c33-9a6f-b07be106643f" />
+</p>
+
+
+
+
+
+
+
+
+
+
+
+## Basic Persistence
+
+
+<p align="center">
+<img src="https://github.com/obiorg/obi-sql/assets/19176533/56ba038c-b8ca-4ffd-b32e-bdc0aca91377" />
+</p>
+
+
+
+
+
+
+
+
