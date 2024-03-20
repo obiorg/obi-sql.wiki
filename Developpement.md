@@ -122,6 +122,10 @@ Unlike the driver, the _machines are specific to a company_ and will therefore b
 
 <p align="center">
 <img src="https://github.com/obiorg/obi-sql/assets/19176533/b444e7ee-b24e-4c33-9a6f-b07be106643f" />
+<br />
+
+![image](https://github.com/obiorg/obi-sql/assets/19176533/675948be-f064-49ab-b528-06315a4fa73a)
+
 </p>
 
 
